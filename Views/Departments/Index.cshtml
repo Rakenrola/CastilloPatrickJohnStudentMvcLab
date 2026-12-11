@@ -1,0 +1,6 @@
+@model IEnumerable<StudentMvcLab.Models.Department>
+@{ ViewData["Title"] = "Departments"; }
+<div class="d-flex justify-content-between align-items-center mb-3"><h1>Departments</h1><a asp-action="Create" class="btn btn-success">Add Department</a></div>
+<table class="table table-striped table-bordered"><thead class="table-dark"><tr><th>Name</th><th>Courses</th><th>Actions</th></tr></thead><tbody>
+@foreach (var d in Model) { <tr><td>@d.Name</td><td>@d.Courses.Count</td><td><a asp-action="Edit" asp-route-id="@d.Id" class="btn btn-sm btn-outline-primary">Edit</a> <a asp-action="Delete" asp-route-id="@d.Id" class="btn btn-sm btn-outline-danger">Delete</a></td></tr> }
+</tbody></table>

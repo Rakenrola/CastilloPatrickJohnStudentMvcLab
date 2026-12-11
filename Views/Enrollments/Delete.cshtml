@@ -1,0 +1,4 @@
+@model StudentMvcLab.Models.Enrollment
+@{ ViewData["Title"] = "Delete Enrollment"; }
+<h1>Delete Enrollment</h1><p>Remove @Model.Student?.Name from @Model.Course?.Title?</p>
+<form asp-action="Delete"><input type="hidden" asp-for="Id" /><button type="submit" class="btn btn-danger">Delete</button> <a asp-action="Index" class="btn btn-secondary">Cancel</a></form>
